@@ -202,6 +202,7 @@ impl Configurable for SemanticBooster {
                     action: None,
                     detail_action: None,
                     drop: None,
+                    link: None,
                 },
             },
             SettingDefinition {
@@ -241,6 +242,7 @@ impl Configurable for SemanticBooster {
                     })),
                     detail_action: None,
                     drop: None,
+                    link: None,
                 },
             },
         ]
